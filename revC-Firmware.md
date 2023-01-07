@@ -1,0 +1,33 @@
+# Atmega fuses
+
+### Bytes
+
+|FUSE|Value|
+|-|-|
+|EFUSE|0x07|
+|HFUSE|0xD1|
+|LFUSE|0xE7|
+
+### Bits
+
+|FUSE|Value|
+|-|-|
+|CKSEL0|1|
+|CKSEL1|1|
+|CKSEL2|1|
+|CKSEL3|0|
+|SUT0|0|
+|SUT1|1|
+|CKOUT|1|
+|CKDIV8|1|
+|BOOTRST|1|
+|BOOTSZ0|0|
+|BOOTSZ1|0|
+|EESAVE|0|
+|WDTON|1|
+|SPIEN|0|
+|DWEN|1|
+|RSTDISBL|1|
+|BODLEVEL0|1|
+|BODLEVEL1|1|
+|BODLEVEL2|1|
